@@ -13,6 +13,6 @@ path = "src/lib.rs"
 
 [dependencies]
 anyhow = "1"
-hidapi = { version = "2", features = ["linux-static-libusb"] }
+hidapi = { version = "2", default-features = false, features = ["linux-static-libusb"] }
 serde = { version = "1", features = ["derive"] }
 tracing = "0.1"
